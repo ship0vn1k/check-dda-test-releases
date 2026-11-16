@@ -1,9 +1,8 @@
 {
   "channel": "test",
-  "sourceCommit": "469f39c91a8efb5deda79c76c28a9d016ab6766f",
-  "versionCode": 41,
-  "versionName": "1.0.7-test.41",
-  "apkUrl": "https://github.com/ship0vn1k/check-dda-test-releases/releases/download/test-41/CheckDDATest-41.apk",
-  "notes": "При смене роли обновляется история. Если справочник изменился, приложение проверит выбранного сотрудника и дефекты в открытой форме.",
-  "sha256": "13f19ab4045ed253ad89f7e42895db5b2e40c2056a606a6f4349cfeb143f76a9"
+  "versionCode": 42,
+  "versionName": "1.0.9-test.42",
+  "apkUrl": "https://github.com/ship0vn1k/check-dda-test-releases/releases/download/test-42/CheckDDATest-42.apk",
+  "notes": "Тестовая сборка Check DDA. Попробуйте несколько фильтров в статистике, выбор цеха для рулонных штор и фото дефекта.",
+  "sha256": "3ff5cf54714211d7f9e25a6fcbd578403b58b6e6ef4f3d04afdcef722c3e6840"
 }
