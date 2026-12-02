@@ -1,8 +1,8 @@
 {
   "channel": "test",
-  "versionCode": 42,
-  "versionName": "1.0.9-test.42",
-  "apkUrl": "https://github.com/ship0vn1k/check-dda-test-releases/releases/download/test-42/CheckDDATest-42.apk",
-  "notes": "Тестовая сборка Check DDA. Попробуйте несколько фильтров в статистике, выбор цеха для рулонных штор и фото дефекта.",
-  "sha256": "3ff5cf54714211d7f9e25a6fcbd578403b58b6e6ef4f3d04afdcef722c3e6840"
+  "versionCode": 43,
+  "versionName": "1.0.9-test.43",
+  "apkUrl": "https://github.com/ship0vn1k/check-dda-test-releases/releases/download/test-43/CheckDDATest-43.apk",
+  "notes": "Добавлена статистика в приложении. При проверке рулонных штор можно выбрать цех и сфотографировать дефект.",
+  "sha256": "9e8f524ed00ea8e87256badebb317475bd792054e745744173f1baa0dfd9c360"
 }
